@@ -1,0 +1,1 @@
+# -os-synchronization-course-for-mantey
